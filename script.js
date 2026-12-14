@@ -3,8 +3,8 @@
 // ==========================================================
 const LOJA = {
   nome: "Social Pet Agropecuária",
-  whatsapp: "5547000000000", // formato: 55 + DDD + número (somente números)
-  telefoneExibicao: "(47) 00000-0000",
+  whatsapp: "5547984697512", // formato: 55 + DDD + número (somente números)
+  telefoneExibicao: "(47) 98469-7512", // formato: (DDD) 9XXXX-XXXX
   endereco: "Tijucas - SC", // coloque rua e número
   mensagem: "Olá! Vim pelo site da Social Pet e gostaria de mais informações."
 };
