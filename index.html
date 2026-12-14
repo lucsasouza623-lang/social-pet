@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Social Pet Agropecuária | Tijucas - SC</title>
+  <meta name="description" content="Social Pet Agropecuária em Tijucas/SC: rações, acessórios, banho e tosa, medicamentos e tudo para o seu pet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">🐾 Social Pet <span>Agropecuária</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="#" class="btn btn--small js-whatsapp">WhatsApp</a>
+      </nav>
+      <button class="cart-toggle" id="cartToggle" type="button" aria-label="Abrir carrinho">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="tag">📍 Tijucas • Santa Catarina</span>
+        <h1>Tudo para o seu pet em um só lugar</h1>
+        <p>Rações, acessórios, medicamentos, banho e tosa e produtos agropecuários com atendimento que trata seu bichinho como da família.</p>
+        <div class="hero__buttons">
+          <a href="#" class="btn js-whatsapp">Pedir pelo WhatsApp</a>
+          <a href="#contato" class="btn btn--outline">Como chegar</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">🐶🐱</div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="strip">
+    <div class="container strip__inner">
+      <div>✅ Produtos de qualidade</div>
+      <div>🚚 Entrega na região</div>
+      <div>💬 Atendimento rápido</div>
+      <div>💚 Amor por animais</div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <h2 class="section__title">Nossos serviços</h2>
+      <p class="section__subtitle">Cuidado completo para cães, gatos e outros animais.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon">🛁</div>
+          <h3>Banho e Tosa</h3>
+          <p>Higiene e estética com carinho e produtos adequados para cada pelagem.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🩺</div>
+          <h3>Medicamentos</h3>
+          <p>Vermífugos, antipulgas, vitaminas e itens para a saúde do seu pet.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🚚</div>
+          <h3>Delivery</h3>
+          <p>Peça pelo WhatsApp e receba ração e produtos sem sair de casa.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🌾</div>
+          <h3>Agropecuária</h3>
+          <p>Rações e insumos para aves, cavalos, bovinos e animais de produção.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="section section--alt" id="produtos">
+    <div class="container">
+      <h2 class="section__title">Nossos produtos</h2>
+      <p class="section__subtitle">Escolha os produtos e finalize seu pedido pelo WhatsApp.</p>
+      <div class="shop-toolbar">
+        <input id="productSearch" class="shop-search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto" />
+        <div class="shop-filters" id="shopFilters">
+          <button class="shop-filter active" type="button" data-category="Todos">Todos</button>
+          <button class="shop-filter" type="button" data-category="Ração">Ração</button>
+          <button class="shop-filter" type="button" data-category="Acessórios">Acessórios</button>
+          <button class="shop-filter" type="button" data-category="Plantas">Plantas</button>
+        </div>
+      </div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <h2 class="section__title">Galeria de fotos</h2>
+      <p class="section__subtitle">Conheça nossas rações, nossos bichinhos e as plantas da loja.</p>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="todos">Todas</button>
+        <button class="filter" data-filter="racao">🦴 Ração</button>
+        <button class="filter" data-filter="animais">🐶 Animais</button>
+        <button class="filter" data-filter="plantas">🌸 Plantas</button>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- Janela de foto ampliada -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">✕</button>
+    <img id="lightboxImg" alt="" />
+  </div>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container about">
+      <div class="about__art" aria-hidden="true">🐕‍🦺</div>
+      <div>
+        <h2 class="section__title section__title--left">Sobre a Social Pet</h2>
+        <p>A Social Pet Agropecuária atende Tijucas e região com produtos para pets e para o campo. Nosso objetivo é simples: oferecer qualidade, bom preço e um atendimento próximo, para que você e seu animal de estimação saiam sempre satisfeitos.</p>
+        <p>Venha nos visitar ou chame no WhatsApp!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">O que dizem nossos clientes</h2>
+      <div class="cards cards--3">
+        <blockquote class="quote">“Atendimento excelente e meu cachorro adorou o banho!” <cite>— Cliente</cite></blockquote>
+        <blockquote class="quote">“Ótimos preços e sempre tem a ração que eu preciso.” <cite>— Cliente</cite></blockquote>
+        <blockquote class="quote">“Entrega rápida e super atenciosos.” <cite>— Cliente</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <h2 class="section__title">Fale com a gente</h2>
+      <div class="contact">
+        <div class="contact__info">
+          <p>📍 <strong>Endereço:</strong> <span id="addr">Tijucas - SC</span></p>
+          <p>📞 <strong>Telefone:</strong> <span class="js-phone-text">(00) 00000-0000</span></p>
+          <p>🕘 <strong>Horário:</strong> Seg a Sex 8h–18h • Sáb 8h–12h</p>
+          <div class="hero__buttons">
+            <a href="#" class="btn js-whatsapp">Chamar no WhatsApp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=-27.2428325,-48.6497215" target="_blank" rel="noopener" class="btn btn--outline">Abrir no Google Maps</a>
+          </div>
+        </div>
+        <div class="contact__map">
+          <iframe
+            title="Mapa da Social Pet Agropecuária"
+            src="https://www.google.com/maps?q=-27.2428325,-48.6497215&z=17&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <p>🐾 <strong>Social Pet Agropecuária</strong> • Tijucas - SC</p>
+      <p class="footer__small">© <span id="year"></span> Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- CARRINHO -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart" id="cart" aria-label="Carrinho de compras" aria-hidden="true">
+    <div class="cart__header">
+      <h3>Meu carrinho</h3>
+      <button class="cart__close" id="cartClose" type="button" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__footer">
+      <div class="cart__total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn cart__checkout" id="cartCheckout" type="button">Finalizar no WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="#" class="whatsapp-float js-whatsapp" aria-label="WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
